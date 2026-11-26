@@ -1,0 +1,14 @@
+---
+layout: layouts/base.njk
+title: Explorations
+description: Technical explorations, experiments, and observations on AI, systems, products, and emerging technologies by Shantanu Phadke.
+---
+<div class="shell writing-page">
+  <header class="writing-header">
+    <div class="kicker">Explorations</div>
+    <h1>Questions worth<br>working through.</h1>
+    <p class="intro">Learning paths, technical experiments, and applied investigations across AI, distributed systems, scientific machine learning, and product design.</p>
+  </header>
+  {% set articles = collections.posts %}
+  {% include 'post-list.njk' %}
+</div>

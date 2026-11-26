@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+article: true
+---
+<article class="article-shell">
+  <header class="article-header">
+    <a class="text-link" href="/writing/">← All writing</a>
+    <div class="writing-meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% if topic %}<span>{{ topic | escape }}</span>{% endif %}</div>
+    <h1>{{ title | escape }}</h1>
+    <p class="article-deck">{{ description | escape }}</p>
+    <div class="article-byline">By {{ site.name }}</div>
+  </header>
+  <div class="prose">{{ content | safe }}</div>
+  <div class="article-end"><a class="text-link" href="/writing/">← More writing</a><a class="text-link" href="/#product">About my work →</a></div>
+</article>
