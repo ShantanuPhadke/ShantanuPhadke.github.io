@@ -1,7 +1,7 @@
 ---
 title: "Behavioral cloning on Push-T with MSE and flow matching"
 date: 2026-12-26
-description: "For CS 285, I trained two policies to push a T-shaped block. Both used squared error. What changed was what I asked the network to predict."
+description: "I trained two policies to push a T-shaped block. Both used squared error. What changed was what I asked the network to predict."
 topic: "Imitation learning"
 draft: false
 ---
